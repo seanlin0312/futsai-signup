@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>報名｜年後輕盈日 墊上肌力訓練 × 滾筒皮拉提斯｜富寀好食膳房</title>
+<meta name="description" content="2/18（四）上午 10:00–11:00，鶯歌。墊上肌力訓練 × 滾筒皮拉提斯，課後帶走富寀養生便當。">
+<meta property="og:title" content="肩頸緊、腰背痠？2/18 墊上肌力訓練 × 滾筒皮拉提斯">
+<meta property="og:description" content="給身體一個早上，好好動、好好吃。鶯歌・富寀好食膳房，名額 20–30 位。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+  :root{
+    --orange:#DE7652; --green:#00564A; --deep:#002C27; --cream:#F4E9DB; --paper:#FBF5EC;
+    --ink:#2B3A36; --muted:#5B6B66; --line:#D9C9B4; --err:#B3261E; --orange-text:#A84B2A;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--cream);color:var(--ink);
+    font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;font-size:18px;line-height:1.7}
+  h1,h2,h3{font-family:'Noto Serif TC',Georgia,serif;margin:0}
+  a{color:var(--green)}
+  .wrap{max-width:640px;margin:0 auto;padding:0 20px}
+
+  /* hero */
+  .hero{background:var(--deep);color:var(--cream);position:relative;overflow:hidden;padding:44px 0 40px}
+  .hero .sun{position:absolute;right:-70px;top:-80px;width:170px;height:170px;border-radius:50%;background:var(--orange)}
+  .hero .moon{position:absolute;right:22px;bottom:22px;width:52px;height:52px;border-radius:50%;background:var(--green)}
+  .hero h1,.hero .sub{max-width:calc(100% - 40px)}
+  .eyebrow{color:var(--orange);font-weight:700;letter-spacing:3px;font-size:15px;position:relative}
+  .hero h1{font-size:44px;line-height:1.2;margin:10px 0 8px;position:relative}
+  .hero .sub{font-family:'Noto Serif TC',Georgia,serif;font-size:20px;color:#E6DDD0;position:relative}
+  .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;position:relative}
+  .pill{background:var(--green);color:var(--cream);border-radius:999px;padding:6px 16px;font-size:16px;font-weight:500}
+  .pill.o{background:var(--orange);color:var(--deep);font-weight:700}
+
+  /* cards */
+  .card{background:var(--paper);border-radius:16px;padding:24px 22px;margin:20px 0}
+  .card h2{font-size:24px;color:var(--green);margin-bottom:12px}
+  .kv{display:grid;grid-template-columns:92px 1fr;gap:8px 12px;font-size:17px}
+  .kv dt{color:var(--muted)} .kv dd{margin:0;font-weight:500}
+  .price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .price b{font-family:'Noto Serif TC',serif;font-size:30px;color:var(--green)}
+  .price s{color:var(--muted);font-size:16px}
+  .ticks{list-style:none;padding:0;margin:0}
+  .ticks li{padding-left:30px;position:relative;margin:6px 0}
+  .ticks li:before{content:"✓";position:absolute;left:4px;color:var(--orange-text);font-weight:700}
+  .teacher-name{font-family:'Noto Serif TC',serif;font-size:22px;font-weight:700;color:var(--deep)}
+  .note{background:var(--cream);border-left:6px solid var(--orange);border-radius:10px;padding:14px 16px;font-size:16px}
+
+  /* form */
+  form .field{margin:0 0 22px}
+  label.q{display:block;font-weight:700;margin-bottom:8px;font-size:18px}
+  .req{color:var(--orange-text);margin-left:4px}
+  .hint{display:block;font-size:15px;color:var(--muted);font-weight:400;margin-top:2px}
+  input[type=text],input[type=tel],input[type=email],textarea,select{
+    width:100%;font:inherit;font-size:18px;padding:14px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+  textarea{min-height:88px;resize:vertical}
+  input:focus,textarea:focus,select:focus{outline:none;border-color:var(--green)}
+  .opts{display:grid;gap:10px}
+  .opts.two{grid-template-columns:1fr 1fr}
+  .opt{display:flex;align-items:center;gap:10px;border:2px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff;cursor:pointer;font-size:17px}
+  .opt input{width:22px;height:22px;accent-color:var(--green);flex:none;margin:0}
+  .opt:has(input:checked){border-color:var(--green);background:#EAF2EF}
+  .sub-field{margin-top:12px}
+  .warn{color:var(--orange-text);font-size:15px;margin-top:8px}
+  .consent{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.6}
+  .consent input{width:24px;height:24px;margin-top:2px;flex:none;accent-color:var(--green)}
+  .privacy{font-size:14px;color:var(--muted);background:var(--cream);border-radius:10px;padding:12px 14px;margin:10px 0 14px}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  .err-msg{color:var(--err);font-weight:700;font-size:16px;margin:0 0 14px;display:none}
+  button.submit{width:100%;font:inherit;font-size:20px;font-weight:700;padding:16px;border:0;border-radius:999px;background:var(--orange);color:var(--deep);cursor:pointer}
+  button.submit:disabled{opacity:.6;cursor:wait}
+  .bank{font-size:16px;line-height:1.9}
+
+  /* done */
+  #done{display:none}
+  .bigid{font-family:'Noto Serif TC',serif;font-size:36px;color:var(--green);font-weight:700;letter-spacing:2px;text-align:center}
+  .center{text-align:center}
+  .linebtn{display:inline-block;background:#06C755;color:#fff;text-decoration:none;font-weight:700;padding:14px 28px;border-radius:999px;font-size:18px}
+  .qr{width:180px;height:180px;margin:14px auto 0;display:block;border-radius:12px;background:#fff;padding:8px}
+  .full{background:var(--orange);color:var(--deep);font-weight:700;text-align:center;border-radius:12px;padding:18px}
+  footer{text-align:center;font-size:14px;color:var(--muted);padding:24px 0 40px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="sun"></div><div class="moon"></div>
+  <div class="wrap">
+    <div class="eyebrow">鶯歌・北大｜富寀好食膳房</div>
+    <h1>肩頸緊、腰背痠？</h1>
+    <div class="sub">給身體一個早上，好好動、好好吃</div>
+    <div class="pills">
+      <span class="pill o">2/18（四）10:00–11:00</span>
+      <span class="pill">墊上肌力訓練 × 滾筒皮拉提斯</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="intro">
+  <div class="card">
+    <h2>活動資訊</h2>
+    <dl class="kv">
+      <dt>時間</dt><dd id="i-date"></dd>
+      <dt>地點</dt><dd id="i-addr"></dd>
+      <dt id="i-trans-k">交通</dt><dd id="i-trans"></dd>
+      <dt>名額</dt><dd>20–30 位，額滿為止</dd>
+      <dt>費用</dt><dd><div class="price"><b id="i-price"></b></div></dd>
+      <dt>課後帶走</dt><dd id="i-gift"></dd>
+    </dl>
+  </div>
+
+  <div class="card">
+    <h2>課程重點</h2>
+    <ul class="ticks">
+      <li>鬆開肩頸和上背，轉頭、抬手更順</li>
+      <li>練核心穩定，站得穩、走得穩</li>
+      <li>跟著呼吸慢慢動，身心一起放鬆</li>
+      <li>動作依個人能力調整，不用勉強</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>授課老師</h2>
+    <div class="teacher-name" id="i-teacher"></div>
+    <ul class="ticks" id="i-bio"></ul>
+  </div>
+
+  <div class="note">
+    <b>請自備瑜伽墊與滾筒</b>（為了個人衛生，建議使用自己的器材）。沒有也沒關係，現場會提供，報名時勾選即可。
+  </div>
+</section>
+
+<div id="full-box" class="card full" style="display:none">名額已滿，謝謝大家的支持！<br>歡迎加入富寀 LINE，下次活動優先通知你。</div>
+
+<section id="form-box" class="card" style="margin-top:28px">
+  <h2>立即報名</h2>
+  <form id="f" novalidate>
+    <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+    <div class="field">
+      <label class="q" for="name">姓名<span class="req">*</span></label>
+      <input type="text" id="name" name="name" autocomplete="name">
+    </div>
+    <div class="field">
+      <label class="q" for="phone">手機<span class="req">*</span></label>
+      <input type="tel" id="phone" name="phone" inputmode="numeric" placeholder="0912345678" autocomplete="tel">
+    </div>
+    <div class="field">
+      <label class="q" for="email">Email<span class="req">*</span><span class="hint">報名成功信和入場憑證會寄到這裡，當天憑信入場</span></label>
+      <input type="email" id="email" name="email" autocomplete="email">
+    </div>
+    <div class="field">
+      <label class="q" for="lineName">LINE 名稱<span class="hint">選填，方便我們聯繫你</span></label>
+      <input type="text" id="lineName" name="lineName">
+    </div>
+
+    <div class="field">
+      <label class="q">瑜伽墊<span class="req">*</span></label>
+      <div class="opts two">
+        <label class="opt"><input type="radio" name="mat" value="自行準備">自行準備</label>
+        <label class="opt"><input type="radio" name="mat" value="需要現場提供">需要現場提供</label>
+      </div>
+    </div>
+    <div class="field">
+      <label class="q">滾筒<span class="req">*</span></label>
+      <div class="opts two">
+        <label class="opt"><input type="radio" name="roller" value="自行準備">自行準備</label>
+        <label class="opt"><input type="radio" name="roller" value="需要現場提供">需要現場提供</label>
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="q">目前是否懷孕或產後？<span class="req">*</span></label>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="pregnancy" value="否">否</label>
+        <label class="opt"><input type="radio" name="pregnancy" value="產後">產後</label>
+        <label class="opt"><input type="radio" name="pregnancy" value="懷孕中">懷孕中</label>
+      </div>
+      <div class="sub-field" id="pp-box" style="display:none">
+        <label class="q" for="postpartumWeeks">產後第幾週？</label>
+        <input type="text" id="postpartumWeeks" name="postpartumWeeks" inputmode="numeric" placeholder="例如：10">
+        <div class="warn">產後媽媽請在產後 6 週以上、並經醫師同意後參加。當天無法攜帶寶寶，請先安排照顧。</div>
+      </div>
+      <div class="warn" id="preg-warn" style="display:none">本課程未針對孕期設計，報名前請先諮詢醫師，並透過 LINE 與我們聯繫。</div>
+    </div>
+
+    <div class="field">
+      <label class="q" for="health">身體狀況或舊傷<span class="hint">選填，例如膝蓋、腰椎、肩膀舊傷，老師會準備替代動作</span></label>
+      <textarea id="health" name="health"></textarea>
+    </div>
+
+    <div class="field">
+      <label class="q">飲食禁忌（便當用）<span class="req">*</span></label>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="diet" value="無">無</label>
+        <label class="opt"><input type="radio" name="diet" value="素食">素食</label>
+        <label class="opt"><input type="radio" name="diet" value="其他">其他（過敏等）</label>
+      </div>
+      <div class="sub-field" id="diet-box" style="display:none">
+        <input type="text" id="dietOther" name="dietOther" placeholder="請說明">
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="q" for="companion">同行朋友姓名<span class="hint">選填。和朋友一起來，請各自填寫報名</span></label>
+      <input type="text" id="companion" name="companion">
+    </div>
+
+    <div class="field">
+      <label class="q" for="source">從哪裡知道這個活動？<span class="req">*</span></label>
+      <select id="source" name="source">
+        <option value="">請選擇</option>
+        <option>里長／里辦公處</option>
+        <option>FB 社團</option>
+        <option>富寀 IG／FB</option>
+        <option>富寀 LINE</option>
+        <option>網路廣告</option>
+        <option>朋友介紹</option>
+        <option>其他</option>
+      </select>
+      <div class="sub-field" id="src-box" style="display:none">
+        <input type="text" id="sourceOther" name="sourceOther" placeholder="請說明">
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="q">這是你第一次認識富寀嗎？<span class="req">*</span></label>
+      <div class="opts two">
+        <label class="opt"><input type="radio" name="firstTime" value="是">是</label>
+        <label class="opt"><input type="radio" name="firstTime" value="否">否</label>
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="q">匯款資訊</label>
+      <div class="bank note" id="bank"></div>
+      <label class="q" for="last5" style="margin-top:14px">匯款帳號後五碼<span class="req">*</span><span class="hint">匯款請填寫後五碼，用以確認是否入帳報名成功</span></label>
+      <input type="text" id="last5" name="last5" inputmode="numeric" maxlength="5" placeholder="12345">
+    </div>
+
+    <div class="privacy">
+      <b>個人資料蒐集說明</b>：富寀好食膳房蒐集你的姓名、聯絡方式、身體狀況與飲食需求，僅用於本次活動的報名聯繫、課程安全、餐點準備與活動通知；不會提供給第三方。活動結束後如需刪除資料，請透過 LINE 告知我們。
+    </div>
+    <div class="field">
+      <label class="consent"><input type="checkbox" id="consent" name="consent">我已閱讀並同意上述個人資料蒐集說明<span class="req">*</span></label>
+    </div>
+
+    <p class="err-msg" id="err"></p>
+    <button class="submit" id="btn" type="submit">送出報名</button>
+  </form>
+</section>
+
+<section id="done">
+  <div class="card center">
+    <h2>報名成功！</h2>
+    <p style="margin:4px 0 6px">你的報名編號</p>
+    <div class="bigid" id="d-id"></div>
+    <p style="font-size:16px;color:var(--muted)">報名成功信已寄到 <b id="d-email"></b><br>沒收到的話，請看一下垃圾郵件匣</p>
+  </div>
+  <div class="card" id="d-pay"></div>
+  <div class="card center">
+    <h2>加入富寀 LINE</h2>
+    <p style="font-size:16px">行前通知、匯款確認都會在 LINE 跟你聯繫</p>
+    <a class="linebtn" id="d-line" href="#" target="_blank" rel="noopener">加入富寀 LINE 好友</a>
+    <img class="qr" id="d-qr" alt="富寀 LINE 加好友 QR Code" style="display:none">
+  </div>
+</section>
+
+</main>
+
+<footer>富寀好食膳房｜<span id="f-contact"></span></footer>
+
+<script>
+/* ================================================================
+ * ★ 活動設定：要改網頁上的文字，改這裡就好
+ * API_URL：貼上 Apps Script「網頁應用程式」的網址（結尾是 /exec）
+ * ================================================================ */
+const CFG = {
+  API_URL: '［貼上 Apps Script 網頁應用程式網址］',
+
+  EVENT_DATE: '2/18（四）上午 10:00–11:00',
+  ADDRESS: '新北市鶯歌區三鶯路43號',
+  LANDMARK: '',     // 選填：附近地標
+  TRANSPORT: '',    // 選填：交通與停車方式
+  PRICE: 799,
+  GIFT: '富寀養生便當 1 份',
+  TEACHER: 'Debbie',
+  TEACHER_BIO: [
+    '曾一對一指導 朱衛茵、陳仙梅',
+    '企業包班：Lexus、Moxa（TRX）',
+    '蘆洲成功國小 教師包班',
+    '與運動營養師 楊承樺 合作'
+  ],
+  BANK: '中國信託銀行（822）',
+  ACCOUNT: '495540619207',
+  ACCOUNT_NAME: '富寀有限公司',
+  LINE_URL: 'https://lin.ee/［你的連結］',
+  LINE_QR_IMG: '',  // 選填：LINE QR 圖片網址
+  CONTACT: '［聯絡電話或 LINE ID］'
+};
+/* ================================================================ */
+
+const $ = id => document.getElementById(id);
+const val = name => { const el = document.querySelector('[name="' + name + '"]:checked'); return el ? el.value : ''; };
+
+CFG.EVENT_DATE.split(/(?<=）)/).forEach(part => {
+  const s = document.createElement('span'); s.textContent = part; s.style.whiteSpace = 'nowrap';
+  $('i-date').appendChild(s);
+});
+$('i-addr').textContent = CFG.ADDRESS + (CFG.LANDMARK ? '（' + CFG.LANDMARK + '）' : '');
+if (CFG.TRANSPORT) { $('i-trans').textContent = CFG.TRANSPORT; }
+else { $('i-trans').style.display = 'none'; $('i-trans-k').style.display = 'none'; }
+$('i-price').textContent = '$' + CFG.PRICE;
+$('i-gift').textContent = CFG.GIFT;
+$('i-teacher').textContent = CFG.TEACHER;
+CFG.TEACHER_BIO.forEach(t => { const li = document.createElement('li'); li.textContent = t; $('i-bio').appendChild(li); });
+$('bank').innerHTML = '';
+[CFG.BANK, '帳號：' + CFG.ACCOUNT, '戶名：' + CFG.ACCOUNT_NAME].forEach((t, i) => {
+  if (i) $('bank').appendChild(document.createElement('br'));
+  $('bank').appendChild(document.createTextNode(t));
+});
+$('f-contact').textContent = CFG.CONTACT;
+
+function showFull() { $('form-box').style.display = 'none'; $('full-box').style.display = 'block'; }
+
+// 打開頁面時查詢是否額滿（查不到就照常顯示表單）
+fetch(CFG.API_URL)
+  .then(r => r.json())
+  .then(s => { if (s && s.full) showFull(); })
+  .catch(() => {});
+
+function callApi(data) {
+  return fetch(CFG.API_URL, {
+    method: 'POST',
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },  // 用 text/plain 避免跨網域預檢
+    body: JSON.stringify(data)
+  }).then(r => r.json());
+}
+
+function refresh() {
+  $('pp-box').style.display = val('pregnancy') === '產後' ? 'block' : 'none';
+  $('preg-warn').style.display = val('pregnancy') === '懷孕中' ? 'block' : 'none';
+  $('diet-box').style.display = val('diet') === '其他' ? 'block' : 'none';
+  $('src-box').style.display = $('source').value === '其他' ? 'block' : 'none';
+}
+document.getElementById('f').addEventListener('change', refresh);
+
+function showErr(msg) { const e = $('err'); e.textContent = msg; e.style.display = msg ? 'block' : 'none'; }
+
+function collect() {
+  const el = $('f').elements;
+  const t = n => el[n].value;
+  return {
+    website: t('website'), name: t('name'), phone: t('phone'), email: t('email'),
+    lineName: t('lineName'),
+    mat: val('mat'), roller: val('roller'), pregnancy: val('pregnancy'),
+    postpartumWeeks: t('postpartumWeeks'), health: t('health'),
+    diet: val('diet'), dietOther: t('dietOther'), companion: t('companion'),
+    source: t('source'), sourceOther: t('sourceOther'), firstTime: val('firstTime'),
+    last5: t('last5'), consent: $('consent').checked
+  };
+}
+
+function check(d) {
+  if (!d.name.trim()) return '請填寫姓名';
+  if (!/^09\d{8}$/.test(d.phone.replace(/[^\d]/g, ''))) return '請填寫正確的手機號碼（09 開頭共 10 碼）';
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email.trim())) return '請填寫正確的 Email（入場憑證會寄到這裡）';
+  if (!d.mat) return '請選擇瑜伽墊要自行準備或現場提供';
+  if (!d.roller) return '請選擇滾筒要自行準備或現場提供';
+  if (!d.pregnancy) return '請選擇是否懷孕或產後';
+  if (!d.diet) return '請選擇飲食禁忌';
+  if (!d.source) return '請選擇從哪裡知道這個活動';
+  if (!d.firstTime) return '請選擇是否第一次認識富寀';
+  const l5 = d.last5.replace(/[^\d]/g, '');
+  if (l5.length !== 5) return '請填寫匯款帳號後五碼（5 位數字）';
+  if (!d.consent) return '請勾選同意個人資料蒐集說明';
+  return '';
+}
+
+$('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const d = collect();
+  const msg = check(d);
+  if (msg) { showErr(msg); return; }
+  showErr('');
+  const btn = $('btn'); btn.disabled = true; btn.textContent = '送出中，請稍候…';
+  const reset = () => { btn.disabled = false; btn.textContent = '送出報名'; };
+  callApi(d)
+    .then(r => {
+      if (r && r.ok) { done(r); return; }
+      reset();
+      const msg = (r && r.error) || '送出失敗，請稍後再試一次。';
+      showErr(msg);
+      if (/名額已滿/.test(msg)) showFull();
+    })
+    .catch(() => {
+      reset();
+      showErr('網路連線不穩，資料沒有送出。請稍後再按一次「送出報名」，或透過 LINE 與我們聯繫。');
+    });
+});
+
+function done(r) {
+  $('intro').style.display = 'none';
+  $('form-box').style.display = 'none';
+  $('done').style.display = 'block';
+  $('d-id').textContent = r.id;
+  $('d-email').textContent = r.email;
+  const pay = $('d-pay'); pay.innerHTML = '';
+  const h = document.createElement('h2');
+  const p = document.createElement('p');
+  h.textContent = '已收到匯款資訊';
+  p.textContent = '我們確認入帳後，會再寄一封「入場憑證」到你的 Email，2/18 當天出示即可入場。';
+  pay.append(h, p);
+  $('d-line').href = CFG.LINE_URL;
+  if (CFG.LINE_QR_IMG) { $('d-qr').src = CFG.LINE_QR_IMG; $('d-qr').style.display = 'block'; }
+  window.scrollTo(0, 0);
+}
+refresh();
+</script>
+</body>
+</html>
