@@ -256,12 +256,9 @@
 
 <section id="done">
   <div class="card center">
-    <h2>報名成功！</h2>
-    <p style="margin:4px 0 6px">你的報名編號</p>
-    <div class="bigid" id="d-id"></div>
-    <p style="font-size:16px;color:var(--muted)">報名成功信已寄到 <b id="d-email"></b><br>沒收到的話，請看一下垃圾郵件匣</p>
+    <h2>收到報名</h2>
+    <p style="margin-top:12px">我們確認入帳後，會寄一封「入場憑證」到你的 Email，2/18 當天出示即可入場。</p>
   </div>
-  <div class="card" id="d-pay"></div>
   <div class="card center">
     <h2>加入富寀 LINE</h2>
     <p style="font-size:16px">行前通知、匯款確認都會在 LINE 跟你聯繫</p>
@@ -407,14 +404,6 @@ function done(r) {
   $('intro').style.display = 'none';
   $('form-box').style.display = 'none';
   $('done').style.display = 'block';
-  $('d-id').textContent = r.id;
-  $('d-email').textContent = r.email;
-  const pay = $('d-pay'); pay.innerHTML = '';
-  const h = document.createElement('h2');
-  const p = document.createElement('p');
-  h.textContent = '已收到匯款資訊';
-  p.textContent = '我們確認入帳後，會再寄一封「入場憑證」到你的 Email，2/18 當天出示即可入場。';
-  pay.append(h, p);
   $('d-line').href = CFG.LINE_URL;
   if (CFG.LINE_QR_IMG) { $('d-qr').src = CFG.LINE_QR_IMG; $('d-qr').style.display = 'block'; }
   window.scrollTo(0, 0);
