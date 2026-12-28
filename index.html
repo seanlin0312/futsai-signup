@@ -214,10 +214,6 @@
       </div>
     </div>
 
-    <div class="field">
-      <label class="q" for="companion">同行朋友姓名<span class="hint">選填。和朋友一起來，請各自填寫報名</span></label>
-      <input type="text" id="companion" name="companion">
-    </div>
 
     <div class="field">
       <label class="q" for="source">從哪裡知道這個活動？<span class="req">*</span></label>
@@ -303,7 +299,7 @@ const CFG = {
   ],
   BANK: '中國信託銀行（822）',
   ACCOUNT: '495540619207',
-  ACCOUNT_NAME: '富寀有限公司',
+  ACCOUNT_NAME: '青檖有限公司',
   LINE_URL: 'https://lin.ee/V9CaDVb',
   LINE_QR_IMG: '',  // 選填：LINE QR 圖片網址
   CONTACT: 'LINE @joymom'
@@ -365,7 +361,7 @@ function collect() {
     lineName: t('lineName'),
     mat: val('mat'), roller: val('roller'), pregnancy: val('pregnancy'),
     postpartumWeeks: t('postpartumWeeks'), health: t('health'),
-    diet: val('diet'), dietOther: t('dietOther'), companion: t('companion'),
+    diet: val('diet'), dietOther: t('dietOther'),
     source: t('source'), sourceOther: t('sourceOther'), firstTime: val('firstTime'),
     last5: t('last5'), consent: $('consent').checked
   };
